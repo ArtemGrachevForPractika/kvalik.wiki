@@ -6,6 +6,8 @@ https://github.com/temiiiyo/kval/wiki
 
 https://drive.google.com/file/d/1EayRPgHx8P00SWdR8C2YWK7pgda_SCFq/view?usp=sharing
 
+https://clck.ru/3MtRTP
+
 гайд
 
 -------------------
