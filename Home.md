@@ -3,6 +3,9 @@
 https://github.com/tretiakovalera/PM04/wiki
 
 https://github.com/temiiiyo/kval/wiki
+
+https://drive.google.com/file/d/1EayRPgHx8P00SWdR8C2YWK7pgda_SCFq/view?usp=sharing
+
 гайд
 
 -------------------
