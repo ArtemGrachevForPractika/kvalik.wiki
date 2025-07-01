@@ -160,3 +160,25 @@ sudo apt install gdebi
 
 если не работает
 
+
+----------------
+
+еще один удаленный доступ
+
+sudo apt update
+
+sudo apt install x11vnc -y
+
+x11vnc -storepasswd
+
+x11vnc -usepw -display :0
+
+Качаем TightVNC на винду
+
+192.168.1.15:5900
+
+Вводим это только свои данные
+
+----------------------------
+
+
